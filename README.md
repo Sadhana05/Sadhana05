@@ -13,7 +13,7 @@
   <li>👩🏻‍💻 Hi, I’m <strong>Sadhana</strong></li>
   <li>💙 Passionate about coding and building creative projects</li>
   <li>🎓 <strong>B.Tech in Information Technology</strong> at Jaya Engineering College</li>
-  <li>🚀 Interested in Data Science and Data Analytics</li>
+  <li>🚀 Interested in Data Science and Full Stack Development</li>
   <li>🤝 Looking to collaborate on innovative and impactful projects</li>
 </ul>
 
